@@ -1,0 +1,323 @@
+@charset "UTF-8";
+/* Миксин замены цвета placeholder у input.
+Нужно добавить в стилях элемента конструкцию вида @include placeholder(#000); */
+@font-face {
+    font-family: "Roboto-Regular";
+    src: url("../fonts/Roboto-Regular.woff2") format("woff2"), url("../fonts/Roboto-Regular.woff") format("woff"), url("../fonts/Roboto-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Roboto-Bold";
+    src: url("../fonts/Roboto-Bold.woff2") format("woff2"), url("../fonts/Roboto-Bold.woff") format("woff"), url("../fonts/Roboto-Bold.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Open Sans Medium";
+    src: url("../fonts/OpenSans-Medium.woff2") format("woff2"), url("../fonts/OpenSans-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Open Sans Bold";
+    src: url("../fonts/OpenSans-Bold.woff2") format("woff2"), url("../fonts/OpenSans-Bold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Open Sans Regular";
+    src: url("../fonts/OpenSans-Regular.woff2") format("woff2"), url("../fonts/OpenSans-Regular.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Open Sans SemiBold";
+    src: url("../fonts/OpenSans-SemiBold.woff2") format("woff2"), url("../fonts/OpenSans-SemiBold.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+.citilink-wrap .article-content .quote-block:before {
+    background-image: url("../img/quote-icon-citi.svg");
+}
+
+.merlion-wrap .article-content .quote-block:before {
+    background-image: url("../img/quote-icon-mer.svg");
+}
+
+.warning-block {
+    padding: 0px 1.5rem 0px 4rem;
+    position: relative;
+    font-family: "Open Sans SemiBold";
+    font-size: 0.875rem !important;
+    line-height: 1.1875rem !important;
+}
+.warning-block:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    margin-top: -1.5rem;
+    width: 2.625rem;
+    height: 2.625rem;
+    background-image: url("../img/warning-icon.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.article-content h1 {
+    font-size: 2.25rem;
+    margin-bottom: 1.6875rem;
+    font-family: "Open Sans Bold";
+}
+.article-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.75rem;
+    color: #222222;
+    font-family: "Open Sans Bold";
+}
+.article-content p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5rem;
+}
+.article-content ol {
+    padding-left: 1.25rem;
+}
+.article-content ol > li {
+    list-style: decimal;
+    margin-bottom: 0.625rem;
+    line-height: 1.75rem;
+}
+.article-content ul {
+    padding-left: 1.25rem;
+}
+.article-content ul > li {
+    list-style: disc;
+    margin-bottom: 0.625rem;
+    line-height: 1.75rem;
+}
+.article-content .img-content {
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+}
+.article-content .quote-block {
+    padding: 0px 1.5rem 0px 4rem;
+    position: relative;
+    font-family: "Open Sans SemiBold";
+    font-size: 0.875rem;
+    line-height: 1.1875rem;
+}
+.article-content .quote-block:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    margin-top: -1.3125rem;
+    width: 2.625rem;
+    height: 2.625rem;
+    background-image: url("../img/quote-icon.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.article-content .download-links {
+    margin-bottom: 3.125rem;
+}
+.article-content a {
+    color: #5E81F4;
+}
+
+@media screen and (max-width: 768px) {
+    .article-content h1 {
+        font-size: 28px;
+        line-height: 28px;
+        margin-bottom: 19px;
+    }
+    .article-content h2 {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .warning-block:before,
+    .article-content .quote-block:before {
+        width: 27px;
+        height: 27px;
+        left: 16px;
+    }
+    .warning-block,
+    .article-content .quote-block {
+        padding: 0px 0px 0px 62px;
+    }
+    .article-footer__block {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+    }
+    .like-article__text {
+        font-size: 13px;
+    }
+    .icon-like, .icon-eye {
+        width: 16px;
+        min-width: 16px;
+        height: 16px;
+    }
+    .like-count {
+        font-size: 13px;
+    }
+    .comments-title {
+        font-size: 18px;
+    }
+    p.quote-block {
+        font-size: 15px;
+        line-height: 26px;
+    }
+    .comments-user__item-right {
+        margin-left: 11px;
+    }
+    .comments-user-name {
+        margin-bottom: 3px;
+        font-size: 14px;
+    }
+    .comments-user-date {
+        font-size: 12px;
+    }
+    .comments__message,
+    .comments__item_answer {
+        padding-left: 49px;
+    }
+    .comments__text {
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 17px;
+    }
+    .comments__user {
+        margin-bottom: 15px;
+    }
+    .comments-answer-link {
+        font-size: 12px;
+    }
+    .comments__item {
+        margin-bottom: 34px;
+    }
+}
+/**/
+.application-accordion__wrap {
+    margin-bottom: 3.75rem;
+}
+
+.accordion-wrap-js > .application-accordion-title {
+    text-transform: uppercase;
+    font-size: 1.1875rem;
+    font-family: "Open Sans Bold";
+    letter-spacing: 0.499px;
+    margin-bottom: 1.5rem;
+}
+.accordion-wrap-js > .application-accordion-title:after {
+    background-image: url("../img/accord-plus-round.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+}
+
+.accordion-wrap-js.open-accordion > .accordion-title-js:after {
+    background-image: url("../img/accord-minus-round.svg");
+}
+
+.application-accordion-block {
+    border-radius: 0.9375rem;
+    background: #E9EAF4;
+    padding: 2.125rem 4.375rem 3.125rem 2.125rem;
+}
+.application-accordion-block p {
+    margin-bottom: 1.5625rem;
+}
+.application-accordion-block p:last-child {
+    margin-bottom: 0;
+}
+
+.application-accordion__table {
+    border-radius: 15px;
+    border: 1px solid #888;
+}
+
+.application-accordion__table-head,
+.application-accordion__table-tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.application-accordion__table-th {
+    padding: 30px 12px 30px 44px;
+    border-right: 1px solid #888;
+    border-bottom: 1px solid #888;
+}
+.application-accordion__table-th:last-child {
+    border-right: none;
+}
+
+.application-accordion__table-td {
+    padding: 15px 12px 15px 44px;
+    border-right: 1px solid #888;
+    border-bottom: 1px solid #888;
+}
+.application-accordion__table-td:last-child {
+    border-right: none;
+}
+
+.application-accordion__table-tr:last-child .application-accordion__table-td {
+    border-bottom: none;
+}
+
+.link-content {
+    font-family: "Open Sans Bold";
+    text-decoration: underline;
+}
+
+.citilink-wrap .link-content {
+    color: #FF5200;
+}
+
+.merlion-wrap .link-content {
+    color: #253196;
+}
+
+.materials__detail-item {
+    display: block;
+    margin-bottom: 3.125rem;
+}
+
+.materials__detail-icon--block {
+    height: 9rem;
+    background: #E9EAF4;
+    border-radius: 0.9375rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    padding: 2.125rem;
+    margin-bottom: 1.25rem;
+}
+
+.materials__detail-icon {
+    max-height: 80%;
+}
+
+.materials__detail-text p {
+    line-height: 1.5rem;
+    margin-bottom: 1.1875rem;
+}

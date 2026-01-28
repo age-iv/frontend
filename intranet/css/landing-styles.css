@@ -1,0 +1,106 @@
+@charset "UTF-8";
+/* Миксин замены цвета placeholder у input.
+Нужно добавить в стилях элемента конструкцию вида @include placeholder(#000); */
+.body {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.img-landing {
+    width: 100%;
+    height: 100%;
+}
+
+map {
+    width: 100%;
+    height: 100%;
+}
+
+.link {
+    position: absolute;
+}
+
+.club {
+    top: 11.875rem;
+    left: 2.9375rem;
+}
+
+.post {
+    top: 40.3125rem;
+    left: 23.1875rem;
+}
+.post img {
+    width: 14.0625rem;
+    height: 15.8125rem;
+}
+
+.place {
+    top: 216px;
+    left: 470px;
+}
+.creat {
+    top: 42.125rem;
+    left: 42.6875rem;
+}
+.home {
+    top: 29.75rem;
+    left: 62rem;
+}
+.kino {
+    top: 23.5rem;
+    left: 94.875rem;
+}
+.lib {
+    top: 36.5625rem;
+    left: 75.9375rem;
+}
+area {
+    background: red;
+}
+area:hover {
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1920px) {
+    html {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 1820px) {
+    html {
+        font-size: 15px;
+    }
+}
+@media screen and (max-width: 1720px) {
+    html {
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 1600px) {
+    html {
+        font-size: 13px;
+    }
+}
+@media screen and (max-width: 1500px) {
+    html {
+        font-size: 12px;
+    }
+}
+@media screen and (max-width: 1370px) {
+    html {
+        font-size: 11px;
+    }
+}
+@media screen and (max-width: 1275px) {
+    html {
+        font-size: 10px;
+    }
+}
+@media screen and (max-width: 1220px) {
+    html {
+        font-size: 9.5px;
+    }
+}
